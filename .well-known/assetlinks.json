@@ -3,6 +3,6 @@
   "target": {
     "namespace": "android_app",
     "package_name": "com.mohsin.schoolmanagement",
-    "sha256_cert_fingerprints": ["CA:BD:58:05:76:6B:E1:B6:86:90:9A:6A:9A:30:A7:78:BD:61:94:50:D1:4E:29:DB:B5:C3:D7:9C:FE:93:AD:80"]
+    "sha256_cert_fingerprints": ["AE:D2:3D:92:FB:31:F3:BA:51:E4:8E:01:F8:CA:E7:D6:38:6C:E2:D5:CB:2A:5A:EF:EA:EE:53:8F:65:BC:3E:F1"]
   }
 }]
